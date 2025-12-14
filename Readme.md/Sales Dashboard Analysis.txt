@@ -1,0 +1,24 @@
+# Sales Dashboard Analysis
+
+## Project Overview
+Analyzed sales data using Excel and created an interactive dashboard
+to track performance and identify business insights.
+
+## Tools Used
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- Slicers
+
+## Analysis Performed
+- Sales by Product
+- Sales by Region
+- Monthly Sales Trend
+
+## Key Insights
+- Identified top-performing products and regions
+- Observed monthly sales trends and seasonality
+- Dashboard updates dynamically using slicers
+
+## Files
+- Excel dashboard file
